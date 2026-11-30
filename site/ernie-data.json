@@ -1,5 +1,92 @@
 [
   {
+    "id": "37ad98b",
+    "versionId": "g3322deb",
+    "eventDate": "24-11-2026",
+    "lastUpdated": "2026-11-25T23:36:02.324+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "63d7063b",
+      "name": "89 North",
+      "city": {
+        "id": "5130672",
+        "name": "Patchogue",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.7656539,
+          "long": -73.0151084
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/89-north-patchogue-ny-usa-63d7063b.html"
+    },
+    "sets": {
+      "set": [
+        {
+          "name": "Set 1:",
+          "song": [
+            {
+              "name": "No Rest",
+              "info": "w/ Dakota Henry on Drums & Nick just on Vocals"
+            },
+            {
+              "name": "Dead Man Walking",
+              "info": "w/ Here Comes the Sun teases"
+            },
+            {
+              "name": "Pluto"
+            },
+            {
+              "name": "Feel Free"
+            }
+          ]
+        },
+        {
+          "name": "Set 2:",
+          "song": [
+            {
+              "name": "Crescent Sun",
+              "info": "w/ all of Dysfunktone"
+            },
+            {
+              "name": "Burning Roses"
+            },
+            {
+              "name": "CHICO"
+            },
+            {
+              "name": "Happy Birthday",
+              "info": "to Raechel"
+            },
+            {
+              "name": "Burning Down the House",
+              "cover": {
+                "mbid": "a94a7155-c79d-4409-9fcf-220cb0e4dc3a",
+                "name": "Talking Heads",
+                "sortName": "Talking Heads",
+                "disambiguation": "",
+                "url": "https://www.setlist.fm/setlists/talking-heads-3bd6b808.html"
+              },
+              "info": "Live debut; w/ all of Dysfunktone"
+            }
+          ]
+        }
+      ]
+    },
+    "info": "Each set was shared/started by Dysfunktone. Before No Rest, Nick replaced Dakota on their song Climbing Your Tree. Dysfunktone started Crescent out of the end of their song PHNTM. The Band then came up & completed the song.",
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2026/89-north-patchogue-ny-37ad98b.html"
+  },
+  {
     "id": "5b7afbec",
     "versionId": "g1b32f954",
     "eventDate": "22-11-2026",
