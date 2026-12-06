@@ -332,6 +332,48 @@ function number(value) {
    NAVIGATION
 ================================================== */
 
+
+function getPageContent() {
+    let content = document.getElementById("content");
+
+    if (!content) {
+        document.getElementById("app").innerHTML = `
+            <header class="hero">
+
+            <div class="hero-logo">
+
+                <img
+                    src="images/ernie_clam.png"
+                    class="clam"
+                    alt="Ernie & The Band"
+                >
+
+            </div>
+
+            <div class="hero-text">
+
+                <h1>ERNIE &amp; THE BAND</h1>
+
+                <p>
+                    Setlist &amp; Show Statistics
+                </p>
+
+            </div>
+
+        </header>
+
+        ${navigation()}
+
+
+            <main id="content"></main>
+        `;
+
+        content = document.getElementById("content");
+    }
+
+    return content;
+}
+
 function navigation() {
 
     return `
@@ -362,21 +404,79 @@ function navigation() {
                 Gaps
             </button>
 
-            <button onclick="showPage('songbank')">
-                Song Bank
+
+            <button onclick="showPage('bandtools')">
+                Band Tools
             </button>
 
-            <button onclick="showPage('roulette')">
-                Song Roulette
-            </button>
 
         </nav>
     `;
 }
 
+
+
+const savedPageViews = {};
+
+function savePageView() {
+    const state = history.state;
+
+    if (!state || state.type !== "page") return;
+
+    const page = state.page;
+
+    if (!["shows", "venues", "cities"].includes(page)) return;
+
+    const dateFilter =
+        document.getElementById("showDateFilter");
+
+    savedPageViews[page] = {
+        scroll: window.scrollY,
+        date: dateFilter ? dateFilter.value : null
+    };
+}
+
+function restorePageView(page) {
+    const saved = savedPageViews[page];
+
+    if (!saved) return;
+
+    if (page === "shows") {
+        const filter =
+            document.getElementById("showDateFilter");
+
+        if (filter && saved.date !== null) {
+            filter.value = saved.date;
+            filterShowsByDate();
+        }
+    }
+
+    requestAnimationFrame(() => {
+        if (history.state &&
+            history.state.type === "page" &&
+            history.state.page === page) {
+            window.scrollTo(0, saved.scroll);
+        }
+    });
+}
+
+function pushUniqueHistory(state, title) {
+    if (savedGapsView && document.getElementById("gap-results")) {
+        savedGapsView.scroll = window.scrollY;
+    }
+
+    savePageView();
+    saveSongsView();
+    if (JSON.stringify(history.state) === JSON.stringify(state)) {
+        return;
+    }
+
+    history.pushState(state, title);
+}
+
 function navigateHistory(state, render) {
 
-    history.pushState(state, "");
+    pushUniqueHistory(state, "");
 
     render();
 
@@ -458,7 +558,7 @@ window.addEventListener("popstate", event => {
 function showPage(page, addHistory = true) {
 
     if (addHistory) {
-        history.pushState(
+        pushUniqueHistory(
             {
                 type: "page",
                 page
@@ -479,21 +579,30 @@ function showPage(page, addHistory = true) {
 
     if (page === "shows") {
         renderShows();
+        restorePageView("shows");
         return;
     }
 
     if (page === "venues") {
         renderVenues();
+        restorePageView("venues");
         return;
     }
 
     if (page === "cities") {
         renderCities();
+        restorePageView("cities");
         return;
     }
 
     if (page === "gaps") {
         renderGaps();
+        return;
+    }
+
+
+    if (page === "bandtools") {
+        renderBandTools();
         return;
     }
 
@@ -512,6 +621,64 @@ function showPage(page, addHistory = true) {
 /* ==================================================
    SONG ROULETTE
 ================================================== */
+
+
+function renderBandTools() {
+
+    getPageContent().innerHTML = `
+
+        <section class="band-tools-hub">
+
+            <h1>Band Tools</h1>
+
+            <p class="band-tools-intro">
+                Everything we need to prepare for the next show.
+            </p>
+
+            <div class="band-tools-grid">
+
+                <button class="band-tool-card"
+                    onclick="showPage('songbank')">
+
+                    <span class="band-tool-title">
+                        Song Bank
+                    </span>
+
+                    <span class="band-tool-description">
+                        Rotation &amp; location-specific song ideas.
+                    </span>
+
+                </button>
+
+                <button class="band-tool-card"
+                    onclick="showPage('roulette')">
+
+                    <span class="band-tool-title">
+                        The Button
+                    </span>
+
+                    <span class="band-tool-description">
+                        When in doubt, press The Button.
+                    </span>
+
+                </button>
+
+            </div>
+
+            <div class="band-tool-future">
+
+                <strong>Archive Manager</strong>
+
+                <p>Coming in a future update.</p>
+
+            </div>
+
+        </section>
+
+    `;
+
+    window.scrollTo(0, 0);
+}
 
 function getRoulettePools() {
 
@@ -602,11 +769,14 @@ function renderRoulette() {
 
     const pools = getRoulettePools();
 
-    document.getElementById("app").innerHTML = `
-        ${navigation()}
+    getPageContent().innerHTML = `
+
 
         <section class="roulette-page">
-            <h1>Song Roulette</h1>
+            <button class="band-tools-back" onclick="showPage('bandtools')">
+        &larr; Band Tools
+    </button>
+    <h1>The Button</h1>
             <p>Can't decide what to play? Give it a spin.</p>
 
             <div class="roulette-buttons">
@@ -839,6 +1009,45 @@ function renderDashboard() {
    SONGS
 ================================================== */
 
+
+let savedSongsView = null;
+
+function saveSongsView() {
+    const search = document.getElementById("songSearch");
+    const type = document.getElementById("songTypeFilter");
+    const sort = document.getElementById("songSort");
+
+    if (!search || !type || !sort) return;
+
+    savedSongsView = {
+        search: search.value,
+        type: type.value,
+        sort: sort.value,
+        scroll: window.scrollY
+    };
+}
+
+function restoreSongsView() {
+    if (!savedSongsView) return;
+
+    document.getElementById("songSearch").value =
+        savedSongsView.search;
+
+    document.getElementById("songTypeFilter").value =
+        savedSongsView.type;
+
+    document.getElementById("songSort").value =
+        savedSongsView.sort;
+
+    filterSongs();
+
+    requestAnimationFrame(() => {
+        if (document.getElementById("songResults")) {
+            window.scrollTo(0, savedSongsView.scroll);
+        }
+    });
+}
+
 function renderSongs() {
 
     const sortedSongs =
@@ -934,6 +1143,7 @@ function renderSongs() {
 
         </section>
     `;
+    restoreSongsView();
 }
 
 function filterSongs() {
@@ -1011,11 +1221,11 @@ function filterSongs() {
     document.getElementById("songResults")
         .innerHTML =
             filtered
-                .map(song => songRow(song))
+                .map(song => songRow(song, sort))
                 .join("");
 }
 
-function songRow(song) {
+function songRow(song, sort = "plays") {
 
     return `
 
@@ -1042,7 +1252,13 @@ function songRow(song) {
 
             <div class="song-count">
 
-                ${song.performances}
+                ${sort === "gap"
+                    ? '<div>' + song.showsSinceLastPlay + ' show gap</div>' +
+                      '<div style="font-size:12px;opacity:0.75">' +
+                      song.performances +
+                      (song.performances === 1 ? ' play' : ' plays') +
+                      '</div>'
+                    : song.performances}
 
             </div>
 
@@ -1064,7 +1280,7 @@ function openSong(name, addHistory = true) {
     if (!song) return;
 
     if (addHistory) {
-        history.pushState(
+        pushUniqueHistory(
             {
                 type: "song",
                 name
@@ -1101,7 +1317,7 @@ function renderSongDetail(song) {
         Object.entries(venueCounts)
             .sort((a, b) => b[1] - a[1]);
 
-    document.getElementById("app").innerHTML = `
+    getPageContent().innerHTML = `
 
         <section class="panel">
 
@@ -1719,7 +1935,7 @@ function openShow(identifier, addHistory = true) {
     if (!show) return;
 
     if (addHistory) {
-        history.pushState(
+        pushUniqueHistory(
             {
                 type: "show",
                 identifier
@@ -1750,7 +1966,7 @@ function renderShowDetail(show) {
 
     });
 
-    document.getElementById("app").innerHTML = `
+    getPageContent().innerHTML = `
 
         <section class="panel">
 
@@ -2081,7 +2297,7 @@ function openVenue(key, addHistory = true) {
     if (!venue) return;
 
     if (addHistory) {
-        history.pushState(
+        pushUniqueHistory(
             {
                 type: "venue",
                 key
@@ -2428,7 +2644,7 @@ function openCity(key, addHistory = true) {
     if (!city) return;
 
     if (addHistory) {
-        history.pushState(
+        pushUniqueHistory(
             {
                 type: "city",
                 key
@@ -3188,7 +3404,7 @@ function renderOverallRotation() {
 
         }).join("");
 
-    document.getElementById("app").innerHTML =
+    getPageContent().innerHTML =
 
         '<section class="panel song-bank-location">' +
 
@@ -3274,6 +3490,57 @@ function distanceMiles(lat1, lon1, lat2, lon2) {
         Math.sqrt(a),
         Math.sqrt(1 - a)
     );
+}
+
+
+function getSongBankCityShows(city) {
+    return shows.filter(show => {
+
+            const showCity =
+                show.venue?.city;
+
+            const lat =
+                Number(showCity?.coords?.lat);
+
+            const lon =
+                Number(showCity?.coords?.long);
+
+            if (
+                !Number.isFinite(lat) ||
+                !Number.isFinite(lon)
+            ) {
+                return false;
+            }
+
+            return (
+                distanceMiles(
+                    city.lat,
+                    city.lon,
+                    lat,
+                    lon
+                ) <= 25
+            );
+        });
+}
+
+function songBankLocationLabel(item, type) {
+
+    let label = item.name;
+
+    if (type === "venue") {
+        label += " — " + item.city;
+    }
+
+    if (type !== "state" && item.state) {
+        label += ", " + item.state;
+    }
+
+    const count = type === "city"
+        ? getSongBankCityShows(item).length
+        : item.showCount;
+
+    return label + " (" + count +
+        (count === 1 ? " show)" : " shows)");
 }
 
 function getSongBankLocations() {
@@ -3599,36 +3866,29 @@ function renderSongBankScopeHome() {
     const locations = getSongBankLocations();
 
     const venueOptions = locations.venues.map(item =>
-        '<option value="' + escapeHtml(item.key) + '">' +
-        escapeHtml(
-            item.name +
-            " — " +
-            item.city +
-            (item.state ? ", " + item.state : "" + " (" + item.showCount + " shows)")
-        ) +
-        '</option>'
-    ).join("");
+            '<option value="' + escapeHtml(item.key) + '">' +
+            escapeHtml(songBankLocationLabel(item, "venue")) +
+            '</option>'
+        ).join("");
 
     const cityOptions = locations.cities.map(item =>
-        '<option value="' + escapeHtml(item.key) + '">' +
-        escapeHtml(
-            item.name +
-            (item.state ? ", " + item.state : "" + " (" + item.showCount + " shows)")
-        ) +
-        '</option>'
-    ).join("");
+            '<option value="' + escapeHtml(item.key) + '">' +
+            escapeHtml(songBankLocationLabel(item, "city")) +
+            '</option>'
+        ).join("");
 
     const stateOptions = locations.states.map(item =>
-        '<option value="' + escapeHtml(item.code) + '">' +
-        escapeHtml(item.name) +
-        '</option>'
-    ).join("");
+            '<option value="' + escapeHtml(item.code) + '">' +
+            escapeHtml(songBankLocationLabel(item, "state")) +
+            '</option>'
+        ).join("");
 
-    document.getElementById("app").innerHTML =
+    getPageContent().innerHTML =
 
         '<section class="panel song-bank-location">' +
 
             '<div class="panel-header">' +
+                '<button class="band-tools-back" onclick="showPage(\'bandtools\')">&larr; Band Tools</button>' +
                 '<h1>SONG BANK</h1>' +
                 '<p>Generate song ideas for a specific venue, city market, or state.</p>' +
             '</div>' +
@@ -3727,7 +3987,7 @@ function renderSongBankScopeHome() {
         });
 
     /* Overall Song Bank lives directly underneath the location selectors */
-    document.getElementById("app").innerHTML +=
+    getPageContent().innerHTML +=
         renderOverallSongBankSections();
 
     document
@@ -3749,7 +4009,7 @@ function openSongBankScope(type, key, addHistory = true) {
     };
 
     if (addHistory) {
-        history.pushState(
+        pushUniqueHistory(
             {
                 type: "songbank-scope",
                 scopeType: type,
@@ -3840,33 +4100,7 @@ function renderSongBankScope() {
 
         if (!city) return;
 
-        targetShows = shows.filter(show => {
-
-            const showCity =
-                show.venue?.city;
-
-            const lat =
-                Number(showCity?.coords?.lat);
-
-            const lon =
-                Number(showCity?.coords?.long);
-
-            if (
-                !Number.isFinite(lat) ||
-                !Number.isFinite(lon)
-            ) {
-                return false;
-            }
-
-            return (
-                distanceMiles(
-                    city.lat,
-                    city.lon,
-                    lat,
-                    lon
-                ) <= 25
-            );
-        });
+        targetShows = getSongBankCityShows(city);
 
         title =
             "SONG BANK — " +
@@ -3924,7 +4158,7 @@ function renderSongBankScope() {
 
     if (!targetShows.length) {
 
-        document.getElementById("app").innerHTML =
+        getPageContent().innerHTML =
             '<section class="panel">' +
                 '<div class="panel-header">' +
                     '<h1>' +
@@ -4291,44 +4525,22 @@ function renderSongBankScopePage(data) {
 
     const venueOptions =
         locations.venues.map(item =>
-            '<option value="' +
-                escapeHtml(item.key) +
-            '">' +
-                escapeHtml(
-                    item.name +
-                    " — " +
-                    item.city +
-                    (
-                        item.state
-                            ? ", " + item.state
-                            : ""
-                    )
-                ) +
+            '<option value="' + escapeHtml(item.key) + '">' +
+            escapeHtml(songBankLocationLabel(item, "venue")) +
             '</option>'
         ).join("");
 
     const cityOptions =
         locations.cities.map(item =>
-            '<option value="' +
-                escapeHtml(item.key) +
-            '">' +
-                escapeHtml(
-                    item.name +
-                    (
-                        item.state
-                            ? ", " + item.state
-                            : ""
-                    )
-                ) +
+            '<option value="' + escapeHtml(item.key) + '">' +
+            escapeHtml(songBankLocationLabel(item, "city")) +
             '</option>'
         ).join("");
 
     const stateOptions =
         locations.states.map(item =>
-            '<option value="' +
-                escapeHtml(item.code) +
-            '">' +
-                escapeHtml(item.name) +
+            '<option value="' + escapeHtml(item.code) + '">' +
+            escapeHtml(songBankLocationLabel(item, "state")) +
             '</option>'
         ).join("");
 
@@ -4416,7 +4628,7 @@ function renderSongBankScopePage(data) {
 
         '</section>';
 
-    document.getElementById("app").innerHTML =
+    getPageContent().innerHTML =
 
         controls +
 
@@ -4596,7 +4808,7 @@ function openSongBankVenue(key, addHistory = true) {
     window.songBankVenue = key;
 
     if (addHistory) {
-        history.pushState(
+        pushUniqueHistory(
             {
                 type: "songbank-venue",
                 key
@@ -4646,7 +4858,7 @@ function renderSongBank() {
     );
 
     if (!venues.length) {
-        document.getElementById("app").innerHTML =
+        getPageContent().innerHTML =
             '<section class="panel"><div class="panel-header"><h2>Song Bank</h2><p>No venue data available.</p></div></section>';
         return;
     }
@@ -5053,6 +5265,8 @@ function renderSongBankPage(data) {
    GAPS
 ================================================== */
 
+let savedGapsView = null;
+
 function renderGaps() {
 
     const GAP_BUSTOUT = 50;
@@ -5182,10 +5396,16 @@ function renderGaps() {
 
     };
 
-    let currentMode = "longest";
+    let currentMode = savedGapsView ? savedGapsView.mode : "longest";
 
-    let sortColumn = "gap";
-    let sortDirection = "desc";
+    let sortColumn = savedGapsView ? savedGapsView.column : "gap";
+    let sortDirection = savedGapsView ? savedGapsView.direction : "desc";
+
+    const defaultSorts = {
+        recent: ["lastPlayed", "desc"],
+        mostPlayed: ["plays", "desc"],
+        neverOne: ["song", "asc"]
+    };
 
     function getSortedSongs(songList) {
 
@@ -5218,11 +5438,12 @@ function renderGaps() {
 
             }
 
-            if (result === 0) {
+            if (sortColumn === "plays") {
+                result = a.performances - b.performances;
+            }
 
-                result =
-                    a.name.localeCompare(b.name);
-
+            if (result === 0 || isNaN(result)) {
+                return a.name.localeCompare(b.name);
             }
 
             return sortDirection === "asc"
@@ -5285,6 +5506,10 @@ function renderGaps() {
 
                         </div>
 
+                        <div class="gap-plays">
+                            ${song.performances}
+                        </div>
+
                         <div class="gap-count">
                             ${song.showsSinceLastPlay}
                         </div>
@@ -5297,7 +5522,13 @@ function renderGaps() {
 
     }
 
-    function renderMode(mode) {
+    function renderMode(mode, resetSort = false) {
+
+        if (resetSort) {
+            const defaults = defaultSorts[mode] || ["gap", "desc"];
+            sortColumn = defaults[0];
+            sortDirection = defaults[1];
+        }
 
         currentMode =
             gapModes[mode]
@@ -5306,6 +5537,18 @@ function renderGaps() {
 
         const selected =
             gapModes[currentMode];
+
+        savedGapsView = {
+            mode: currentMode,
+            column: sortColumn,
+            direction: sortDirection,
+            scroll: window.scrollY
+        };
+
+        document.getElementById("gap-mode").value = currentMode;
+
+        document.getElementById("gap-sort-plays").innerHTML =
+            "Plays" + sortIndicator("plays");
 
         document.getElementById("gap-results")
             .innerHTML =
@@ -5453,6 +5696,16 @@ function renderGaps() {
                 </div>
 
                 <div
+                    id="gap-sort-plays"
+                    class="gap-sortable"
+                    role="button"
+                    tabindex="0"
+                    title="Sort by plays"
+                >
+                    Plays
+                </div>
+
+                <div
                     id="gap-sort-gap"
                     class="gap-sortable"
                     role="button"
@@ -5486,7 +5739,7 @@ function renderGaps() {
         .addEventListener(
             "change",
             event => {
-                renderMode(event.target.value);
+                renderMode(event.target.value, true);
             }
         );
 
@@ -5562,7 +5815,26 @@ function renderGaps() {
             }
         );
 
-    renderMode("longest");
+    const playsHeader = document.getElementById("gap-sort-plays");
+
+    playsHeader.addEventListener("click", () => handleSort("plays"));
+
+    playsHeader.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            handleSort("plays");
+        }
+    });
+
+    const previousScroll = savedGapsView ? savedGapsView.scroll : 0;
+
+    renderMode(currentMode);
+
+    requestAnimationFrame(() => {
+        if (document.getElementById("gap-results")) {
+            window.scrollTo(0, previousScroll);
+        }
+    });
 
 }
 /* ==================================================

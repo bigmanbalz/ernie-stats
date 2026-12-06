@@ -1379,3 +1379,60 @@ button:hover {
         padding: 15px;
     }
 }
+
+
+/* Foundation repair: sortable Gaps play counts */
+
+.gap-column-head,
+.gap-row {
+    grid-template-columns: minmax(0, 1fr) 170px 70px 70px;
+}
+
+.gap-plays,
+#gap-sort-plays {
+    text-align: right;
+}
+
+.gap-plays {
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 700px) {
+    .gap-column-head,
+    .gap-row {
+        grid-template-columns: minmax(0, 1fr) 90px 42px 42px;
+        column-gap: 8px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .gap-column-head {
+        font-size: 9px;
+        letter-spacing: 0;
+    }
+
+    .gap-count {
+        font-size: 18px;
+    }
+}
+
+.band-tools-back {
+    display: block;
+    width: fit-content;
+    margin: 0 0 16px;
+    padding: 8px 12px;
+    background: transparent;
+    border: 1px solid #555;
+    border-radius: 6px;
+    color: #55bf94;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.band-tools-back:hover,
+.band-tools-back:focus-visible {
+    background: #303030;
+    border-color: #55bf94;
+}
