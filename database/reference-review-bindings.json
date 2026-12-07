@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "bindings": [
+    {
+      "seedId": "coconut-lyric",
+      "showId": "5b76e7ec",
+      "setIndex": 0,
+      "entryIndex": 4,
+      "sourceTitle": "Get Down",
+      "sourceInfo": "\"You put the lime in the coconut and shake it all up...\" jam",
+      "reason": "ambiguous-lyric-reference",
+      "retain": [],
+      "blockTitles": [
+        "\"You put the lime in the coconut",
+        "shake it all up...\""
+      ]
+    },
+    {
+      "seedId": "lengthwise",
+      "showId": "6376e6f3",
+      "setIndex": 1,
+      "entryIndex": 7,
+      "sourceTitle": "Fire",
+      "sourceInfo": "LTP 2021; w/ Doug Nulty singing Lengthwise with John over the intro",
+      "reason": "ambiguous-musical-reference",
+      "retain": [],
+      "blockTitles": [
+        "Doug Nulty singing Lengthwise with John over the"
+      ]
+    },
+    {
+      "seedId": "drums-other-one",
+      "showId": "5376cbfd",
+      "setIndex": 1,
+      "entryIndex": 7,
+      "sourceTitle": "Crescent Sun",
+      "sourceInfo": "w/ Drums & The Other One jam",
+      "reason": "ambiguous-drums-reference",
+      "retain": [],
+      "blockTitles": [
+        "Drums"
+      ]
+    },
+    {
+      "seedId": "nfl-on-fox",
+      "showId": "737186e9",
+      "setIndex": 0,
+      "entryIndex": 4,
+      "sourceTitle": "Sand",
+      "sourceInfo": "w/ Kevin Griffin on Guitar; Riders on the Storm jam, That Girl is Poison tease by Nick & NFL on FOX",
+      "reason": "missing-reference-type",
+      "retain": [
+        {
+          "title": "Riders on the Storm",
+          "type": "jam"
+        },
+        {
+          "title": "That Girl is Poison",
+          "type": "tease"
+        }
+      ],
+      "blockTitles": [
+        "NFL on FOX"
+      ]
+    },
+    {
+      "seedId": "star-wars-themes",
+      "showId": "3376e019",
+      "setIndex": 0,
+      "entryIndex": 7,
+      "sourceTitle": "Crescent Sun",
+      "sourceInfo": "w/ Star Wars jam [complete with Main Theme/Imperial March teases & SFX]",
+      "reason": "ambiguous-compound-title",
+      "retain": [
+        {
+          "title": "Star Wars",
+          "type": "jam"
+        }
+      ],
+      "blockTitles": [
+        "[complete with Main Theme/Imperial March",
+        "Main Theme/Imperial March"
+      ]
+    },
+    {
+      "seedId": "2002",
+      "showId": "2b76ecf2",
+      "setIndex": 0,
+      "entryIndex": 11,
+      "sourceTitle": "Shakedown Street",
+      "sourceInfo": "w/ 2002 teases; On Broadway quotes sang as \"On Shakedown\" [->]",
+      "reason": "possible-title-error",
+      "retain": [],
+      "blockTitles": [
+        "2002"
+      ]
+    },
+    {
+      "seedId": "towelie",
+      "showId": "43768bb3",
+      "setIndex": 0,
+      "entryIndex": 11,
+      "sourceTitle": "Money Man",
+      "sourceInfo": "w/ 2001 tease, Funky Town teases & Towelie quotes",
+      "reason": "musical-or-nonmusical-reference",
+      "retain": [],
+      "blockTitles": [
+        "Towelie"
+      ]
+    },
+    {
+      "seedId": "help-slipknot",
+      "showId": "2b76ec12",
+      "setIndex": 0,
+      "entryIndex": 3,
+      "sourceTitle": "Sand",
+      "sourceInfo": "w/ Help On The Way/Slipknot! & West L.A. Fadeaway teases",
+      "reason": "ambiguous-compound-title",
+      "retain": [],
+      "blockTitles": [
+        "Help On The Way/Slipknot!"
+      ]
+    },
+    {
+      "seedId": "sugar-magnolia",
+      "showId": "2b76d4ce",
+      "setIndex": 1,
+      "entryIndex": 4,
+      "sourceTitle": "Fire on the Mountain",
+      "sourceInfo": "w/ Sugar Magnolia jam ending",
+      "reason": "ambiguous-reference-type",
+      "retain": [],
+      "blockTitles": [
+        "Sugar Magnolia"
+      ]
+    },
+    {
+      "seedId": "another-brick",
+      "showId": "2b7d8886",
+      "setIndex": 0,
+      "entryIndex": 2,
+      "sourceTitle": "Access Me",
+      "sourceInfo": "w/ Jump On It teases & Another Brick in the Walk jam; inc./unf. [->]",
+      "reason": "possible-title-error",
+      "retain": [],
+      "blockTitles": [
+        "Another Brick in the Walk"
+      ]
+    }
+  ]
+}

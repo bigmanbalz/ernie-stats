@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "entryClassifications": {
+    "Jam": {
+      "category": "jam",
+      "subtype": "generic"
+    },
+    "Another Jam": {
+      "category": "jam",
+      "subtype": "generic"
+    },
+    "Yet Another Jam": {
+      "category": "jam",
+      "subtype": "generic"
+    },
+    "Mountain Jam": {
+      "category": "cover"
+    },
+    "Drums": {
+      "category": "original"
+    },
+    "(Stella Break)": {
+      "category": "other"
+    },
+    "(A Swingin') Birthday Announcment": {
+      "category": "other"
+    }
+  },
+  "aliases": {},
+  "entryOverrides": {},
+  "showStatuses": {},
+  "sameDayOrder": {
+    "11-07-2026": [
+      "137339e1",
+      "137339dd"
+    ],
+    "20-04-2023": [
+      "376edcb",
+      "1b76edcc"
+    ]
+  },
+  "dismissedReviews": []
+}

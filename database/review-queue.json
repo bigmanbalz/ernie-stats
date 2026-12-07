@@ -1,0 +1,3611 @@
+{
+  "schemaVersion": 1,
+  "buildId": "b65d3890c725b796a83254fffd4c935c3145c599eb97724c46f089714ff7595c",
+  "reviews": [
+    {
+      "reviewId": "review-15aca46188ffc345eb0a312f",
+      "category": "entry-classification",
+      "reason": "ambiguous-jam-title",
+      "status": "needs-review",
+      "showId": "3376ecbd",
+      "setIndex": 0,
+      "entryIndex": 1,
+      "identityKey": null,
+      "date": "15-09-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Wind Jam",
+      "sourceInfo": ">",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-3376ecbd.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "category": "unresolved",
+        "subtype": null,
+        "parentTitle": null
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-a5b02326a235da6a6bee7b2b77a36710",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-9a46e51e7cfdfba8e53e0f2c",
+      "category": "entry-classification",
+      "reason": "ambiguous-jam-title",
+      "status": "needs-review",
+      "showId": "1372592d",
+      "setIndex": 1,
+      "entryIndex": 0,
+      "identityKey": null,
+      "date": "27-06-2026",
+      "venue": "Arrowhead Ranch",
+      "city": "Parksville",
+      "sourceTitle": "Secret Jam",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2026/arrowhead-ranch-parksville-ny-1372592d.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "category": "unresolved",
+        "subtype": null,
+        "parentTitle": null
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-9f630f028bc3351b25ed543e93de463e",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-a012f057e0829c48eb8dbfdb",
+      "category": "entry-classification",
+      "reason": "tape-with-live-participation",
+      "status": "needs-review",
+      "showId": "7b7e3290",
+      "setIndex": 1,
+      "entryIndex": 0,
+      "identityKey": null,
+      "date": "23-12-2022",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Gotta Jibboo",
+      "sourceInfo": "As Moodmaker played Gotta Jibboo, The Band jammed along until Moodmaker faded out [->]",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/blue-point-brewery-patchogue-ny-7b7e3290.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "category": "other",
+        "subtype": "tape",
+        "parentTitle": null
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-91d57ac31d48a6b8499c304bf3a9f587",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-c3c00372b51b2ecbd70f50bb",
+      "category": "entry-classification",
+      "reason": "ambiguous-jam-title",
+      "status": "needs-review",
+      "showId": "2376d4b7",
+      "setIndex": 1,
+      "entryIndex": 1,
+      "identityKey": null,
+      "date": "24-08-2024",
+      "venue": "Beau’s Bar",
+      "city": "Greenlawn",
+      "sourceTitle": "Whole Ocean Jam",
+      "sourceInfo": ">",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2024/beaus-bar-greenlawn-ny-2376d4b7.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "category": "unresolved",
+        "subtype": null,
+        "parentTitle": null
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-52a89e7dbe1f73c2002bca18336c0884",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-e35307113a61f91b5db4fbc2",
+      "category": "entry-classification",
+      "reason": "ambiguous-jam-title",
+      "status": "needs-review",
+      "showId": "3b76d4a8",
+      "setIndex": 1,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "26-08-2024",
+      "venue": "89 North",
+      "city": "Patchogue",
+      "sourceTitle": "Space/Jam",
+      "sourceInfo": "w/ Estimated Prophet teases by John & Rob [->]",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2024/89-north-patchogue-ny-3b76d4a8.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "category": "unresolved",
+        "subtype": null,
+        "parentTitle": null
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-284671c201424f89dd8be815cb3a3e57",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-f4e9df60644b46543ff3f874",
+      "category": "entry-classification",
+      "reason": "ambiguous-jam-title",
+      "status": "needs-review",
+      "showId": "1b74dd68",
+      "setIndex": 0,
+      "entryIndex": 7,
+      "identityKey": null,
+      "date": "08-05-2026",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Golf Jam",
+      "sourceInfo": "->",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2026/blue-point-brewery-patchogue-ny-1b74dd68.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "category": "unresolved",
+        "subtype": null,
+        "parentTitle": null
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-bd488863505989d34190dfd8f2e51542",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-0afcebe66195e7493e95d80c",
+      "category": "reference-interpretation",
+      "reason": "ambiguous-reference-type",
+      "status": "needs-review",
+      "showId": "2b76d4ce",
+      "setIndex": 1,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "23-08-2024",
+      "venue": "Ophelia's",
+      "city": "Albany",
+      "sourceTitle": "Fire on the Mountain",
+      "sourceInfo": "w/ Sugar Magnolia jam ending",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2024/ophelias-albany-ny-2b76d4ce.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "w/ Sugar Magnolia jam ending",
+      "proposedInterpretation": {
+        "seedId": "sugar-magnolia",
+        "seedIds": [
+          "sugar-magnolia"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "ambiguous-reference-type",
+            "text": "Sugar Magnolia jam ending"
+          },
+          {
+            "reason": "ambiguous-reference-type",
+            "text": "w/ Sugar Magnolia jam ending",
+            "seedId": "sugar-magnolia"
+          }
+        ],
+        "retainedReferences": [],
+        "withheldReferences": [],
+        "originalAnnotation": "w/ Sugar Magnolia jam ending"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-3041fb08001b2759d26aaccf95d9ca5d",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-13a22b699dd13279adfa0816",
+      "category": "reference-interpretation",
+      "reason": "possible-title-error",
+      "status": "needs-review",
+      "showId": "2b7d8886",
+      "setIndex": 0,
+      "entryIndex": 2,
+      "identityKey": null,
+      "date": "31-10-2026",
+      "venue": "People's Pub",
+      "city": "Bayport",
+      "sourceTitle": "Access Me",
+      "sourceInfo": "w/ Jump On It teases & Another Brick in the Walk jam; inc./unf. [->]",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2026/peoples-pub-bayport-ny-2b7d8886.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "w/ Jump On It teases & Another Brick in the Walk jam; inc./unf. [->]",
+      "proposedInterpretation": {
+        "seedId": "another-brick",
+        "seedIds": [
+          "another-brick"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "possible-title-error",
+            "text": "w/ Jump On It teases & Another Brick in the Walk jam; inc./unf. [->]",
+            "seedId": "another-brick"
+          }
+        ],
+        "retainedReferences": [
+          {
+            "title": "Jump On It",
+            "type": "tease",
+            "sourceClause": "Jump On It teases & Another Brick in the Walk jam",
+            "notes": ""
+          }
+        ],
+        "withheldReferences": [
+          {
+            "title": "Another Brick in the Walk",
+            "type": "jam",
+            "sourceClause": "Jump On It teases & Another Brick in the Walk jam",
+            "notes": "",
+            "reason": "historical-review"
+          }
+        ],
+        "originalAnnotation": "w/ Jump On It teases & Another Brick in the Walk jam; inc./unf. [->]"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-b9a51492faee08eaae71e13ec1ef869c",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-313b1c96108cc949f5f5e65e",
+      "category": "reference-interpretation",
+      "reason": "possible-title-error",
+      "status": "needs-review",
+      "showId": "2b76ecf2",
+      "setIndex": 0,
+      "entryIndex": 11,
+      "identityKey": null,
+      "date": "26-07-2023",
+      "venue": "The Mann Center Parking Lot",
+      "city": "Philadelphia",
+      "sourceTitle": "Shakedown Street",
+      "sourceInfo": "w/ 2002 teases; On Broadway quotes sang as \"On Shakedown\" [->]",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/the-mann-center-parking-lot-philadelphia-pa-2b76ecf2.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "w/ 2002 teases; On Broadway quotes sang as \"On Shakedown\" [->]",
+      "proposedInterpretation": {
+        "seedId": "2002",
+        "seedIds": [
+          "2002"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "possible-title-error",
+            "text": "w/ 2002 teases; On Broadway quotes sang as \"On Shakedown\" [->]",
+            "seedId": "2002"
+          }
+        ],
+        "retainedReferences": [
+          {
+            "title": "On Broadway",
+            "type": "quote",
+            "sourceClause": "On Broadway quotes sang as \"On Shakedown\"",
+            "notes": "Sang as \"On Shakedown\""
+          }
+        ],
+        "withheldReferences": [
+          {
+            "title": "2002",
+            "type": "tease",
+            "sourceClause": "2002 teases",
+            "notes": "",
+            "reason": "historical-review"
+          }
+        ],
+        "originalAnnotation": "w/ 2002 teases; On Broadway quotes sang as \"On Shakedown\" [->]"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-cb8cbbe01491ade4820361227b5d2c59",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-33fb4fdb1f632781f33252d1",
+      "category": "reference-interpretation",
+      "reason": "ambiguous-drums-reference",
+      "status": "needs-review",
+      "showId": "5376cbfd",
+      "setIndex": 1,
+      "entryIndex": 7,
+      "identityKey": null,
+      "date": "29-09-2025",
+      "venue": "89 North",
+      "city": "Patchogue",
+      "sourceTitle": "Crescent Sun",
+      "sourceInfo": "w/ Drums & The Other One jam",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2025/89-north-patchogue-ny-5376cbfd.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "w/ Drums & The Other One jam",
+      "proposedInterpretation": {
+        "seedId": "drums-other-one",
+        "seedIds": [
+          "drums-other-one"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "ambiguous-drums-reference",
+            "text": "w/ Drums & The Other One jam",
+            "seedId": "drums-other-one"
+          }
+        ],
+        "retainedReferences": [
+          {
+            "title": "The Other One",
+            "type": "jam",
+            "sourceClause": "Drums & The Other One jam",
+            "notes": ""
+          }
+        ],
+        "withheldReferences": [
+          {
+            "title": "Drums",
+            "type": "jam",
+            "sourceClause": "Drums & The Other One jam",
+            "notes": "",
+            "reason": "historical-review"
+          }
+        ],
+        "originalAnnotation": "w/ Drums & The Other One jam"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-a40b9a40524d1c2d20d8f086865138cd",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-367058fa42952d8bb0fb0598",
+      "category": "reference-interpretation",
+      "reason": "ambiguous-lyric-reference",
+      "status": "needs-review",
+      "showId": "5b76e7ec",
+      "setIndex": 0,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "25-11-2023",
+      "venue": "Industry Lounge & Gallery",
+      "city": "Huntington",
+      "sourceTitle": "Get Down",
+      "sourceInfo": "\"You put the lime in the coconut and shake it all up...\" jam",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/industry-lounge-and-gallery-huntington-ny-5b76e7ec.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "\"You put the lime in the coconut and shake it all up...\" jam",
+      "proposedInterpretation": {
+        "seedId": "coconut-lyric",
+        "seedIds": [
+          "coconut-lyric"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "ambiguous-lyric-reference",
+            "text": "\"You put the lime in the coconut and shake it all up...\" jam",
+            "seedId": "coconut-lyric"
+          }
+        ],
+        "retainedReferences": [],
+        "withheldReferences": [
+          {
+            "title": "\"You put the lime in the coconut",
+            "type": "jam",
+            "sourceClause": "\"You put the lime in the coconut and shake it all up...\" jam",
+            "notes": "",
+            "reason": "historical-review"
+          },
+          {
+            "title": "shake it all up...\"",
+            "type": "jam",
+            "sourceClause": "\"You put the lime in the coconut and shake it all up...\" jam",
+            "notes": "",
+            "reason": "historical-review"
+          }
+        ],
+        "originalAnnotation": "\"You put the lime in the coconut and shake it all up...\" jam"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-5a4640e1435a1db7f9ca2d6c8729f6d1",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-54f83e6df5ab780a808a419e",
+      "category": "reference-interpretation",
+      "reason": "ambiguous-compound-title",
+      "status": "needs-review",
+      "showId": "2b76ec12",
+      "setIndex": 0,
+      "entryIndex": 3,
+      "identityKey": null,
+      "date": "10-06-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Sand",
+      "sourceInfo": "w/ Help On The Way/Slipknot! & West L.A. Fadeaway teases",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-2b76ec12.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "w/ Help On The Way/Slipknot! & West L.A. Fadeaway teases",
+      "proposedInterpretation": {
+        "seedId": "help-slipknot",
+        "seedIds": [
+          "help-slipknot"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "ambiguous-compound-title",
+            "text": "w/ Help On The Way/Slipknot! & West L.A. Fadeaway teases",
+            "seedId": "help-slipknot"
+          }
+        ],
+        "retainedReferences": [
+          {
+            "title": "West L.A. Fadeaway",
+            "type": "tease",
+            "sourceClause": "Help On The Way/Slipknot! & West L.A. Fadeaway teases",
+            "notes": ""
+          }
+        ],
+        "withheldReferences": [
+          {
+            "title": "Help On The Way/Slipknot!",
+            "type": "tease",
+            "sourceClause": "Help On The Way/Slipknot! & West L.A. Fadeaway teases",
+            "notes": "",
+            "reason": "historical-review"
+          }
+        ],
+        "originalAnnotation": "w/ Help On The Way/Slipknot! & West L.A. Fadeaway teases"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-66bdcd16eba8240007b87651980b1efb",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-7609e2a8fea1dd250ca304cc",
+      "category": "reference-interpretation",
+      "reason": "ambiguous-compound-title",
+      "status": "needs-review",
+      "showId": "3376e019",
+      "setIndex": 0,
+      "entryIndex": 7,
+      "identityKey": null,
+      "date": "04-05-2024",
+      "venue": "Thatch Meadow Farm",
+      "city": "Saint James",
+      "sourceTitle": "Crescent Sun",
+      "sourceInfo": "w/ Star Wars jam [complete with Main Theme/Imperial March teases & SFX]",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2024/thatch-meadow-farm-saint-james-ny-3376e019.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "w/ Star Wars jam [complete with Main Theme/Imperial March teases & SFX]",
+      "proposedInterpretation": {
+        "seedId": "star-wars-themes",
+        "seedIds": [
+          "star-wars-themes"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "unrecognized-reference-suffix",
+            "text": "Star Wars jam [complete with Main Theme/Imperial March teases & SFX]"
+          },
+          {
+            "reason": "ambiguous-compound-title",
+            "text": "w/ Star Wars jam [complete with Main Theme/Imperial March teases & SFX]",
+            "seedId": "star-wars-themes"
+          }
+        ],
+        "retainedReferences": [
+          {
+            "title": "Star Wars",
+            "type": "jam",
+            "sourceClause": "Star Wars jam [complete with Main Theme/Imperial March teases & SFX]",
+            "notes": ""
+          }
+        ],
+        "withheldReferences": [
+          {
+            "title": "[complete with Main Theme/Imperial March",
+            "type": "tease",
+            "sourceClause": "Star Wars jam [complete with Main Theme/Imperial March teases & SFX]",
+            "notes": "",
+            "reason": "historical-review"
+          }
+        ],
+        "originalAnnotation": "w/ Star Wars jam [complete with Main Theme/Imperial March teases & SFX]"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-c58b6bde9948d9067554b87edc0b77bd",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-955f465119a0aff6031e4dde",
+      "category": "reference-interpretation",
+      "reason": "musical-or-nonmusical-reference",
+      "status": "needs-review",
+      "showId": "43768bb3",
+      "setIndex": 0,
+      "entryIndex": 11,
+      "identityKey": null,
+      "date": "11-03-2023",
+      "venue": "89 North",
+      "city": "Patchogue",
+      "sourceTitle": "Money Man",
+      "sourceInfo": "w/ 2001 tease, Funky Town teases & Towelie quotes",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/89-north-patchogue-ny-43768bb3.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "w/ 2001 tease, Funky Town teases & Towelie quotes",
+      "proposedInterpretation": {
+        "seedId": "towelie",
+        "seedIds": [
+          "towelie"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "musical-or-nonmusical-reference",
+            "text": "w/ 2001 tease, Funky Town teases & Towelie quotes",
+            "seedId": "towelie"
+          }
+        ],
+        "retainedReferences": [
+          {
+            "title": "2001",
+            "type": "tease",
+            "sourceClause": "2001 tease, Funky Town teases & Towelie quotes",
+            "notes": ""
+          },
+          {
+            "title": "Funky Town",
+            "type": "tease",
+            "sourceClause": "2001 tease, Funky Town teases & Towelie quotes",
+            "notes": ""
+          }
+        ],
+        "withheldReferences": [
+          {
+            "title": "Towelie",
+            "type": "quote",
+            "sourceClause": "2001 tease, Funky Town teases & Towelie quotes",
+            "notes": "",
+            "reason": "historical-review"
+          }
+        ],
+        "originalAnnotation": "w/ 2001 tease, Funky Town teases & Towelie quotes"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-449e92121172456010fddfc1a61b2ed6",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-bfe84251a0a5fc6d0a3a2a65",
+      "category": "reference-interpretation",
+      "reason": "missing-reference-type",
+      "status": "needs-review",
+      "showId": "737186e9",
+      "setIndex": 0,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "23-05-2026",
+      "venue": "Pat Cav's Backyard",
+      "city": "Sayville",
+      "sourceTitle": "Sand",
+      "sourceInfo": "w/ Kevin Griffin on Guitar; Riders on the Storm jam, That Girl is Poison tease by Nick & NFL on FOX",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2026/pat-cavs-backyard-sayville-ny-737186e9.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "w/ Kevin Griffin on Guitar; Riders on the Storm jam, That Girl is Poison tease by Nick & NFL on FOX",
+      "proposedInterpretation": {
+        "seedId": "nfl-on-fox",
+        "seedIds": [
+          "nfl-on-fox"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "unrecognized-reference-suffix",
+            "text": "Riders on the Storm jam, That Girl is Poison tease by Nick & NFL on FOX"
+          },
+          {
+            "reason": "missing-reference-type",
+            "text": "w/ Kevin Griffin on Guitar; Riders on the Storm jam, That Girl is Poison tease by Nick & NFL on FOX",
+            "seedId": "nfl-on-fox"
+          }
+        ],
+        "retainedReferences": [
+          {
+            "title": "Riders on the Storm",
+            "type": "jam",
+            "sourceClause": "Riders on the Storm jam, That Girl is Poison tease by Nick & NFL on FOX",
+            "notes": ""
+          },
+          {
+            "title": "That Girl is Poison",
+            "type": "tease",
+            "sourceClause": "Riders on the Storm jam, That Girl is Poison tease by Nick & NFL on FOX",
+            "notes": "By Nick"
+          }
+        ],
+        "withheldReferences": [],
+        "originalAnnotation": "w/ Kevin Griffin on Guitar; Riders on the Storm jam, That Girl is Poison tease by Nick & NFL on FOX"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-7d03ffdb96770e9e2ea2df669857ff8c",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-ceddf39405da151388098cc7",
+      "category": "reference-interpretation",
+      "reason": "ambiguous-musical-reference",
+      "status": "needs-review",
+      "showId": "6376e6f3",
+      "setIndex": 1,
+      "entryIndex": 7,
+      "identityKey": null,
+      "date": "27-01-2024",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Fire",
+      "sourceInfo": "LTP 2021; w/ Doug Nulty singing Lengthwise with John over the intro",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2024/blue-point-brewery-patchogue-ny-6376e6f3.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": "LTP 2021; w/ Doug Nulty singing Lengthwise with John over the intro",
+      "proposedInterpretation": {
+        "seedId": "lengthwise",
+        "seedIds": [
+          "lengthwise"
+        ],
+        "reviewReasons": [
+          {
+            "reason": "ambiguous-musical-reference",
+            "text": "LTP 2021; w/ Doug Nulty singing Lengthwise with John over the intro",
+            "seedId": "lengthwise"
+          }
+        ],
+        "retainedReferences": [],
+        "withheldReferences": [
+          {
+            "title": "Doug Nulty singing Lengthwise with John over the",
+            "type": "fakeout",
+            "sourceClause": "Doug Nulty singing Lengthwise with John over the intro",
+            "notes": "",
+            "reason": "historical-review"
+          }
+        ],
+        "originalAnnotation": "LTP 2021; w/ Doug Nulty singing Lengthwise with John over the intro"
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-b337b8e7d79de336da10eb13a27365a8",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-0cc8be3626086ab3be373652",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "5b7ecbe4",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "12-06-2022",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/blue-point-brewery-patchogue-ny-5b7ecbe4.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "5b7ecbe4",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-4ca5d5670b0e6effd3fafd5ff8f57afb",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-0d3264f6107d4931369f8bab",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "7b7e3294",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "14-07-2022",
+      "venue": "Birdies",
+      "city": "Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/birdies-patchogue-ny-7b7e3294.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "7b7e3294",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-2c084f3ad1331f1cff9871c7a8341d39",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-15fd2e2c4c3d5289aa68b838",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "537ecbdd",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "24-06-2022",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/blue-point-brewery-patchogue-ny-537ecbdd.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "537ecbdd",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-f89a3f7c6938f759f0697ef5c3f02192",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-173a6f97456129f49481c887",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "337e2cc5",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "20-03-2018",
+      "venue": "Sunnyvale",
+      "city": "Brooklyn",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/sunnyvale-brooklyn-ny-337e2cc5.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "337e2cc5",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-923c45bb32088ce6e978808d043ec016",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-1b1a5d255baa939275078918",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "137e3961",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "04-09-2021",
+      "venue": "The Salty Bastard",
+      "city": "Davis Park",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/the-salty-bastard-davis-park-ny-137e3961.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "137e3961",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-c7bb0c2e5c07dbcf7f518759443813fc",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-1cdbfc461d060abd7150f91a",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "337e2ce5",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "14-12-2018",
+      "venue": "One Eye Jacks",
+      "city": "Bethpage",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/one-eye-jacks-bethpage-ny-337e2ce5.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "337e2ce5",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-c3a03470127469e51f9b8be344d023e0",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-1e3f1daa50fac1a22941a18a",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "3b7e2ce0",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "21-12-2018",
+      "venue": "Revolution Bar & Music Hall",
+      "city": "Amityville",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/revolution-bar-and-music-hall-amityville-ny-3b7e2ce0.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "3b7e2ce0",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-c9faaa3556de91463e7a895a0e5d9037",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-1e7158f62db47ac5f2534a6a",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "7b7e3284",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "27-07-2022",
+      "venue": "Jones Beach State Park",
+      "city": "Wantagh",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/jones-beach-state-park-wantagh-ny-7b7e3284.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "7b7e3284",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-1ea0e5fc2176ca2e3b1e1cf056b9e475",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-1f332d38e815c9d7b20e7eaf",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "1b7e390c",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "31-12-2019",
+      "venue": "Beau’s Bar",
+      "city": "Greenlawn",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/beaus-bar-greenlawn-ny-1b7e390c.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "1b7e390c",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-7cd8734000b4e53d9fe6a9ec30b8f462",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-206c5a83983a8c0fdfc27e96",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "3b7e2ce8",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "20-03-2019",
+      "venue": "Revolution Bar & Music Hall",
+      "city": "Amityville",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/revolution-bar-and-music-hall-amityville-ny-3b7e2ce8.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "3b7e2ce8",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-2d29e7d115cd7723675dac65c056d426",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-21679c1e09ea3879ddd55ef5",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "2b7e2cf6",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "14-09-2019",
+      "venue": "BrickHouse Brewery & Restaurant",
+      "city": "Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/brickhouse-brewery-and-restaurant-patchogue-ny-2b7e2cf6.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "2b7e2cf6",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-61dd6fdbf13f156fab9f5ccf467e50c9",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-29b22bb2fa5154c705e463ca",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "4b7ecbfe",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "08-11-2022",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/blue-point-brewery-patchogue-ny-4b7ecbfe.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "4b7ecbfe",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-2ca65b3752aa5ead4974d37208b05bfd",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-2ad31392bcff2f1a62bdbda3",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "2b7e2ce2",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "16-03-2019",
+      "venue": "Halfway Down",
+      "city": "Freeport",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/halfway-down-freeport-ny-2b7e2ce2.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "2b7e2ce2",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-c6eef3d6f05e0c68a97ea1c80355ffcf",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-34936f8bc6b753cc5e5af8a6",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "37e394b",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "06-06-2021",
+      "venue": "Beau’s Bar",
+      "city": "Greenlawn",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/beaus-bar-greenlawn-ny-37e394b.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "37e394b",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-9f16ab2febf9d2922a7d90458d001609",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-35740d064af78c182fdaa88f",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "1b7e3940",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "02-04-2021",
+      "venue": "K.J. Farrell's Bar & Grill",
+      "city": "Bellmore",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/kj-farrells-bar-and-grill-bellmore-ny-1b7e3940.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "1b7e3940",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-90333cd1f391eee886eb810a352ebdb8",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-3749edcc77b7779294e28ce3",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "537ecbe9",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "30-08-2022",
+      "venue": "The Bitter End",
+      "city": "New York",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/the-bitter-end-new-york-ny-537ecbe9.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "537ecbe9",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-53357a3558b993c35dc3b7512330de4b",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-3a8822a3d759755a2447ca74",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "37e396f",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "31-01-2021",
+      "venue": "Beau’s Bar",
+      "city": "Greenlawn",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/beaus-bar-greenlawn-ny-37e396f.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "37e396f",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-08f75e9420321dfb2d0a04844c1191b2",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-4aef1331fc9fe603e6b20682",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "2b7e2cda",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "14-09-2018",
+      "venue": "One Eye Jacks",
+      "city": "Bethpage",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/one-eye-jacks-bethpage-ny-2b7e2cda.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "2b7e2cda",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-6011f4a80efe1bac8b6f4adb99f341c4",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-5d6c2f2a235141d9feca300a",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "37e395f",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "23-07-2021",
+      "venue": "Jones Beach Bandshell",
+      "city": "Wantagh",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/jones-beach-bandshell-wantagh-ny-37e395f.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "37e395f",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-4f42c8c7187ef392bb09881d625d8a05",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-5eb3db91d6418beafbfaeb97",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "537ecbb9",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "20-05-2022",
+      "venue": "JT's Farmhouse",
+      "city": "Bayport",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/jts-farmhouse-bayport-ny-537ecbb9.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "537ecbb9",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-ae676a21a7bf091595cb6a0e1e9c4f20",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-6a2415ec1963f296076ba535",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "537ecbc9",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "28-06-2022",
+      "venue": "Birdies",
+      "city": "Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/birdies-patchogue-ny-537ecbc9.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "537ecbc9",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-f2bb2ebe14c0456b1cdf645a2ca16d68",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-6a62b7f218fea26493e9d186",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "437ecbdf",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "22-06-2022",
+      "venue": "The Warehouse",
+      "city": "Amityville",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/the-warehouse-amityville-ny-437ecbdf.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "437ecbdf",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-30fcabd43349cdfe44c0ae7735d69773",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-6b4eb88d8418b8f639d8bbed",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "1b7e3964",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "20-08-2021",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/blue-point-brewery-patchogue-ny-1b7e3964.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "1b7e3964",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-5ea39d5d82045da26b755763b36b6d95",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-793e22f67591e3a70dcbfb4c",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "237e2ccb",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "01-06-2018",
+      "venue": "One Eye Jacks",
+      "city": "Bethpage",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/one-eye-jacks-bethpage-ny-237e2ccb.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "237e2ccb",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-c7ce514c157760ee171c5dc8409bd8c2",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-8524c380a3674a81ef000b0f",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "3b7e2ce4",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "15-12-2018",
+      "venue": "Katie's of Smithtown",
+      "city": "Smithtown",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/katies-of-smithtown-smithtown-ny-3b7e2ce4.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "3b7e2ce4",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-94e152222bc195b451d193ab40442e2e",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-943d68ffaef341a49b661f8f",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "4b7ecbaa",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "14-04-2022",
+      "venue": "Garden Social Beer Garden & Kitchen",
+      "city": "East Meadow",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/garden-social-beer-garden-and-kitchen-east-meadow-ny-4b7ecbaa.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "4b7ecbaa",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-d919c58342788f8c6c854304a7491307",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-94cb5b9c201301bdec8c7cc8",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "7b7eca74",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "01-04-2022",
+      "venue": "Beau’s Bar",
+      "city": "Greenlawn",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/beaus-bar-greenlawn-ny-7b7eca74.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "7b7eca74",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-5852e37e62eab2da1e40d575a1d648a5",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-96fabc7e3899a2a96eba0d6f",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "137e3959",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "22-08-2021",
+      "venue": "Jackson's",
+      "city": "Commack",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/jacksons-commack-ny-137e3959.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "137e3959",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-dbd165959d0b7d61d7c6304713d499c0",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-a23de151e0534fdc40448326",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "237e2cc7",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "25-05-2018",
+      "venue": "Revolution Bar & Music Hall",
+      "city": "Amityville",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/revolution-bar-and-music-hall-amityville-ny-237e2cc7.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "237e2cc7",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-397d30cd1495714a77121e293ef02bc3",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-add855f88e71c58667ff2c97",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "37e3967",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "19-08-2021",
+      "venue": "Downtown",
+      "city": "Riverhead",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/downtown-riverhead-ny-37e3967.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "37e3967",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-00b18dfc65c6a398bdd016572b25c838",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-c220133d9a75f0a9699afde3",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "537ecbd1",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "25-06-2022",
+      "venue": "Flynn's Fire Island",
+      "city": "Ocean Beach",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/flynns-fire-island-ocean-beach-ny-537ecbd1.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "537ecbd1",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-8764f392c61a01f0c762da58525950cf",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-c4e40adc06b7bb4bf5f8f72d",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "1b7e396c",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "30-10-2021",
+      "venue": "Beau’s Bar",
+      "city": "Greenlawn",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/beaus-bar-greenlawn-ny-1b7e396c.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "1b7e396c",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-7202d57448b6db2586a2d9f3a97f2332",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-d5feea6f1400c633994e11cf",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "2b7e2ce6",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "07-12-2018",
+      "venue": "Revolution Bar & Music Hall",
+      "city": "Amityville",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/revolution-bar-and-music-hall-amityville-ny-2b7e2ce6.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "2b7e2ce6",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-10095c3e697fd449631f5c641f5e02d0",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-d6ec678b9ecc15c8a59ae79a",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "437ecbeb",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "24-09-2022",
+      "venue": "Arrowhead Ranch",
+      "city": "Parksville",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/arrowhead-ranch-parksville-ny-437ecbeb.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "437ecbeb",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-1417bf9d42358e66d0f995add12765d0",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-e0223d81342e2c660e58aa31",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "5b7ecbd4",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "27-06-2022",
+      "venue": "Pine Grove Inn",
+      "city": "East Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/pine-grove-inn-east-patchogue-ny-5b7ecbd4.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "5b7ecbd4",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-8eaa1fd247ea3e2ac9dfb8672e3ab514",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-e7d9f0a2b9fed02bad0f587e",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "2b7e2cea",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "05-06-2019",
+      "venue": "RJ Daniels",
+      "city": "Rockville Centre",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/rj-daniels-rockville-centre-ny-2b7e2cea.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "2b7e2cea",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-7f221f170e8a5f58961b5b932d41d753",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-e8da19e4eb6490655bb8be11",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "137e3945",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "03-01-2021",
+      "venue": "K.J. Farrell's Bar & Grill",
+      "city": "Bellmore",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2021/kj-farrells-bar-and-grill-bellmore-ny-137e3945.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "137e3945",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-f26867a8251781e7947c09008d93082f",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-f3bbf54918f300aef093ee4a",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "4b7ecbbe",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "21-05-2022",
+      "venue": "Pine Grove Inn",
+      "city": "East Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/pine-grove-inn-east-patchogue-ny-4b7ecbbe.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "4b7ecbbe",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-c2e7b04a05a6820bc614ece8ab4d81cf",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-fa36b7c7e2dd6a8cfbf140bc",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "437ecbb3",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "20-04-2022",
+      "venue": "Bobbique",
+      "city": "Patchogue",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/bobbique-patchogue-ny-437ecbb3.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "437ecbb3",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-936933eff1e374295ebced324778d42a",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-fa9a8e9dc456731fa9c195ec",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "4b7ecbf6",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "29-10-2022",
+      "venue": "Beau’s Bar",
+      "city": "Greenlawn",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/beaus-bar-greenlawn-ny-4b7ecbf6.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "4b7ecbf6",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-f6b29a5603e10e141d16da68be3db527",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-faecaaf1d019bd843f407aac",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "2b7e2cc6",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "19-04-2018",
+      "venue": "Revolution Bar & Music Hall",
+      "city": "Amityville",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/revolution-bar-and-music-hall-amityville-ny-2b7e2cc6.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "2b7e2cc6",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-668bb930179ae14caefe4847dd0620c5",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-fca95b41e82452112ba0b8f7",
+      "category": "show-completeness",
+      "reason": "missing-setlist",
+      "status": "needs-review",
+      "showId": "37e393b",
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": null,
+      "date": "26-12-2020",
+      "venue": "Beau’s Bar",
+      "city": "Greenlawn",
+      "sourceTitle": "",
+      "sourceInfo": "",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2020/beaus-bar-greenlawn-ny-37e393b.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "showId": "37e393b",
+        "status": "missing",
+        "statusLabel": "Not Yet Available",
+        "statusSource": "inferred",
+        "entryCount": 0,
+        "openerConfirmed": false,
+        "closerConfirmed": false,
+        "eligibility": {
+          "showCount": true,
+          "touringHistory": true,
+          "songGaps": true,
+          "knownPerformances": false,
+          "lengthStatistics": false,
+          "openerStatistics": false,
+          "closerStatistics": false
+        },
+        "reviewReasons": [
+          "missing-setlist"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-a26cae266b407a22f0933bf1ea191383",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-eda0149bbff2835d693ffec0",
+      "category": "song-classification",
+      "reason": "conflicting-classification",
+      "status": "needs-review",
+      "showId": null,
+      "setIndex": null,
+      "entryIndex": null,
+      "identityKey": "blaze on",
+      "date": null,
+      "venue": null,
+      "city": null,
+      "sourceTitle": "Blaze On",
+      "sourceInfo": "",
+      "sourceUrl": null,
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "categories": [
+          "cover",
+          "original"
+        ],
+        "coverArtists": [
+          "Phish"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-3700a89ca84b88ac9ecd6713beece77a",
+      "sourceMatchCount": 0,
+      "identificationMethod": "show-or-identity",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-00834907c2aada647a7e7fad",
+      "category": "transition",
+      "reason": "multiple-transition-markers",
+      "status": "needs-review",
+      "showId": "1376a199",
+      "setIndex": 2,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "27-01-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Psycho Killer",
+      "sourceInfo": "Debut Cover) (> First Tube reprise > Sand reprise",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-1376a199.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "stop-start",
+        "markers": [
+          ">",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-2009908bfbade7cecc0109a760cc09a6",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-0df25f54e3f34bb609bace63",
+      "category": "transition",
+      "reason": "possible-embedded-reprise",
+      "status": "needs-review",
+      "showId": "4b768b92",
+      "setIndex": 0,
+      "entryIndex": 7,
+      "identityKey": null,
+      "date": "29-03-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Going Down the Road Feeling Bad",
+      "sourceInfo": "-> China Cat Sunflower reprise >",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-4b768b92.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "unresolved",
+        "markers": [
+          "->",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-9ece6dbdd9b76707067bb937b38a591a",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-171d67b0b12e15bc4f2defcc",
+      "category": "transition",
+      "reason": "end-of-set-transition",
+      "status": "needs-review",
+      "showId": "7b7e3290",
+      "setIndex": 1,
+      "entryIndex": 7,
+      "identityKey": null,
+      "date": "23-12-2022",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Gotta Jibboo",
+      "sourceInfo": "w/ John & Rob leaving during the jam and Jesse Smith & Jim Fontana joining [->]",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2022/blue-point-brewery-patchogue-ny-7b7e3290.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "jammed-through",
+        "markers": [
+          "[->]"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-9838d7feb5dab9c8ffbc80bcd5fc8458",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-29f12d5732d4d39c8da9ed1f",
+      "category": "transition",
+      "reason": "possible-embedded-reprise",
+      "status": "needs-review",
+      "showId": "2b76ecd6",
+      "setIndex": 0,
+      "entryIndex": 8,
+      "identityKey": null,
+      "date": "14-08-2023",
+      "venue": "89 North",
+      "city": "Patchogue",
+      "sourceTitle": "Minglewood Blues",
+      "sourceInfo": "incomplete/unfinished) (> China Cat Sunflower reprise >",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/89-north-patchogue-ny-2b76ecd6.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "stop-start",
+        "markers": [
+          ">",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-cbf79eed47d82781176b73fc16889c15",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-3b2cde71431c59a5d73e3630",
+      "category": "transition",
+      "reason": "possible-embedded-reprise",
+      "status": "needs-review",
+      "showId": "1376a199",
+      "setIndex": 2,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "27-01-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Psycho Killer",
+      "sourceInfo": "Debut Cover) (> First Tube reprise > Sand reprise",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-1376a199.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "stop-start",
+        "markers": [
+          ">",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-4b90fe290543cb2e5353b8b85e9f4003",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-6aec18208585fd92951b56b4",
+      "category": "transition",
+      "reason": "possible-embedded-reprise",
+      "status": "needs-review",
+      "showId": "1376a199",
+      "setIndex": 1,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "27-01-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Mountain Jam",
+      "sourceInfo": "> China Cat Sunflower reprise >",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-1376a199.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "stop-start",
+        "markers": [
+          ">",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-0b3d181ebeb273bc0f8b33b80256415a",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-81dafc6d45618a46337a81f5",
+      "category": "transition",
+      "reason": "end-of-set-transition",
+      "status": "needs-review",
+      "showId": "4b768b92",
+      "setIndex": 2,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "29-03-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Melissa",
+      "sourceInfo": "-> I Shall Be Released reprise",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-4b768b92.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "jammed-through",
+        "markers": [
+          "->"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-276b02b2ce514e760522380d40a696f0",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-833692ead23c403eea75da06",
+      "category": "transition",
+      "reason": "conflicting-transition-markers",
+      "status": "needs-review",
+      "showId": "4b768b92",
+      "setIndex": 0,
+      "entryIndex": 7,
+      "identityKey": null,
+      "date": "29-03-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Going Down the Road Feeling Bad",
+      "sourceInfo": "-> China Cat Sunflower reprise >",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-4b768b92.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "unresolved",
+        "markers": [
+          "->",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-98fef1475754e7c40d03af68e3140c47",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-a158c15304c596852a523b6f",
+      "category": "transition",
+      "reason": "possible-embedded-reprise",
+      "status": "needs-review",
+      "showId": "5b768b38",
+      "setIndex": 0,
+      "entryIndex": 5,
+      "identityKey": null,
+      "date": "04-03-2023",
+      "venue": "Southernside Brewing Co.",
+      "city": "Greenville",
+      "sourceTitle": "Mountain Jam",
+      "sourceInfo": "> China Cat Sunflower reprise >",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/southernside-brewing-co-greenville-nc-5b768b38.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "stop-start",
+        "markers": [
+          ">",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-a66345753917b8e07478b0c589e9d746",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-a71d42efe46fb53d4bae363c",
+      "category": "transition",
+      "reason": "multiple-transition-markers",
+      "status": "needs-review",
+      "showId": "2b76ecd6",
+      "setIndex": 0,
+      "entryIndex": 8,
+      "identityKey": null,
+      "date": "14-08-2023",
+      "venue": "89 North",
+      "city": "Patchogue",
+      "sourceTitle": "Minglewood Blues",
+      "sourceInfo": "incomplete/unfinished) (> China Cat Sunflower reprise >",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/89-north-patchogue-ny-2b76ecd6.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "stop-start",
+        "markers": [
+          ">",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-e876869f8df14280a412ea9b3a3c0fcd",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-b1e39aca4eb0475da06bfbbf",
+      "category": "transition",
+      "reason": "multiple-transition-markers",
+      "status": "needs-review",
+      "showId": "5b768b38",
+      "setIndex": 0,
+      "entryIndex": 5,
+      "identityKey": null,
+      "date": "04-03-2023",
+      "venue": "Southernside Brewing Co.",
+      "city": "Greenville",
+      "sourceTitle": "Mountain Jam",
+      "sourceInfo": "> China Cat Sunflower reprise >",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/southernside-brewing-co-greenville-nc-5b768b38.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "stop-start",
+        "markers": [
+          ">",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-d52d8dc497cf3799aca49f50169cc974",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-bd5caad4dcf9fd2510d7bf2a",
+      "category": "transition",
+      "reason": "possible-embedded-reprise",
+      "status": "needs-review",
+      "showId": "4b768b92",
+      "setIndex": 2,
+      "entryIndex": 2,
+      "identityKey": null,
+      "date": "29-03-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Turn On Your Love Light",
+      "sourceInfo": "-> Not Fade Away reprise",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-4b768b92.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "jammed-through",
+        "markers": [
+          "->"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-6ed6f17397af6f7726c8ef08ffe70a70",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-ddaf5d32984e374f555c0fa5",
+      "category": "transition",
+      "reason": "possible-embedded-reprise",
+      "status": "needs-review",
+      "showId": "4b768b92",
+      "setIndex": 2,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "29-03-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Melissa",
+      "sourceInfo": "-> I Shall Be Released reprise",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-4b768b92.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "jammed-through",
+        "markers": [
+          "->"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-57117cc110fde381eddf53f7b8cdee0e",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    },
+    {
+      "reviewId": "review-f4f0da849cadd012cf7bcc9b",
+      "category": "transition",
+      "reason": "multiple-transition-markers",
+      "status": "needs-review",
+      "showId": "1376a199",
+      "setIndex": 1,
+      "entryIndex": 4,
+      "identityKey": null,
+      "date": "27-01-2023",
+      "venue": "Blue Point Brewery",
+      "city": "Patchogue",
+      "sourceTitle": "Mountain Jam",
+      "sourceInfo": "> China Cat Sunflower reprise >",
+      "sourceUrl": "https://www.setlist.fm/setlist/ernie-and-the-band/2023/blue-point-brewery-patchogue-ny-1376a199.html",
+      "referenceTitle": null,
+      "referenceType": null,
+      "sourceClause": null,
+      "proposedInterpretation": {
+        "transition": "stop-start",
+        "markers": [
+          ">",
+          ">"
+        ]
+      },
+      "resolutionOptions": [
+        "correct-source",
+        "resolve-in-archive",
+        "accept-as-written",
+        "defer"
+      ],
+      "persistentId": "issue-a2392fd5859f376ce10bdae0b6ea4407",
+      "sourceMatchCount": 1,
+      "identificationMethod": "unique-source",
+      "requiresReconciliation": false,
+      "savedDecision": null,
+      "decisionApplied": false
+    }
+  ],
+  "summary": {
+    "total": 73,
+    "byCategory": {
+      "entry-classification": 6,
+      "reference-interpretation": 10,
+      "show-completeness": 42,
+      "song-classification": 1,
+      "transition": 14
+    },
+    "byStatus": {
+      "needs-review": 73
+    }
+  },
+  "inactiveDecisions": [],
+  "history": [],
+  "reconciliation": {
+    "total": 10,
+    "unchanged": 10,
+    "relocated": 0,
+    "unresolved": 0
+  },
+  "reconciliationHistory": [],
+  "publicationBlocked": false
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "coconut-lyric",
+      "match": "You put the lime in the coconut",
+      "reason": "ambiguous-lyric-reference",
+      "retain": [],
+      "blockTitles": [
+        "\"You put the lime in the coconut",
+        "shake it all up...\""
+      ]
+    },
+    {
+      "id": "lengthwise",
+      "match": "Doug Nulty singing Lengthwise",
+      "reason": "ambiguous-musical-reference",
+      "retain": [],
+      "blockTitles": [
+        "Doug Nulty singing Lengthwise with John over the"
+      ]
+    },
+    {
+      "id": "drums-other-one",
+      "match": "Drums",
+      "matchReference": {
+        "title": "Drums",
+        "type": "jam"
+      },
+      "reason": "ambiguous-drums-reference",
+      "retain": [],
+      "blockTitles": [
+        "Drums"
+      ]
+    },
+    {
+      "id": "nfl-on-fox",
+      "match": "NFL on FOX",
+      "reason": "missing-reference-type",
+      "retain": [
+        {
+          "title": "Riders on the Storm",
+          "type": "jam"
+        },
+        {
+          "title": "That Girl is Poison",
+          "type": "tease"
+        }
+      ],
+      "blockTitles": [
+        "NFL on FOX"
+      ]
+    },
+    {
+      "id": "star-wars-themes",
+      "match": "Main Theme/Imperial March",
+      "reason": "ambiguous-compound-title",
+      "retain": [
+        {
+          "title": "Star Wars",
+          "type": "jam"
+        }
+      ],
+      "blockTitles": [
+        "[complete with Main Theme/Imperial March",
+        "Main Theme/Imperial March"
+      ]
+    },
+    {
+      "id": "2002",
+      "match": "2002",
+      "matchReference": {
+        "title": "2002",
+        "type": "tease"
+      },
+      "reason": "possible-title-error",
+      "retain": [],
+      "blockTitles": [
+        "2002"
+      ]
+    },
+    {
+      "id": "towelie",
+      "match": "Towelie",
+      "reason": "musical-or-nonmusical-reference",
+      "retain": [],
+      "blockTitles": [
+        "Towelie"
+      ]
+    },
+    {
+      "id": "help-slipknot",
+      "match": "Help On The Way/Slipknot!",
+      "reason": "ambiguous-compound-title",
+      "retain": [],
+      "blockTitles": [
+        "Help On The Way/Slipknot!"
+      ]
+    },
+    {
+      "id": "sugar-magnolia",
+      "match": "Sugar Magnolia jam ending",
+      "reason": "ambiguous-reference-type",
+      "retain": [],
+      "blockTitles": [
+        "Sugar Magnolia"
+      ]
+    },
+    {
+      "id": "another-brick",
+      "match": "Another Brick in the Walk",
+      "reason": "possible-title-error",
+      "retain": [],
+      "blockTitles": [
+        "Another Brick in the Walk"
+      ]
+    }
+  ]
+}
