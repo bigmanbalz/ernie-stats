@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "name": "Long Island",
+  "cities": [
+    [
+      "Amityville",
+      "NY"
+    ],
+    [
+      "Bayport",
+      "NY"
+    ],
+    [
+      "Bellmore",
+      "NY"
+    ],
+    [
+      "Bethpage",
+      "NY"
+    ],
+    [
+      "Brookhaven",
+      "NY"
+    ],
+    [
+      "Center Moriches",
+      "NY"
+    ],
+    [
+      "Commack",
+      "NY"
+    ],
+    [
+      "Davis Park",
+      "NY"
+    ],
+    [
+      "East Meadow",
+      "NY"
+    ],
+    [
+      "East Patchogue",
+      "NY"
+    ],
+    [
+      "Freeport",
+      "NY"
+    ],
+    [
+      "Greenlawn",
+      "NY"
+    ],
+    [
+      "Holtsville",
+      "NY"
+    ],
+    [
+      "Huntington",
+      "NY"
+    ],
+    [
+      "Lake Ronkonkoma",
+      "NY"
+    ],
+    [
+      "Ocean Beach",
+      "NY"
+    ],
+    [
+      "Patchogue",
+      "NY"
+    ],
+    [
+      "Port Jefferson",
+      "NY"
+    ],
+    [
+      "Riverhead",
+      "NY"
+    ],
+    [
+      "Rockville Centre",
+      "NY"
+    ],
+    [
+      "Saint James",
+      "NY"
+    ],
+    [
+      "Sayville",
+      "NY"
+    ],
+    [
+      "Smithtown",
+      "NY"
+    ],
+    [
+      "Stony Brook",
+      "NY"
+    ],
+    [
+      "Wantagh",
+      "NY"
+    ]
+  ]
+}

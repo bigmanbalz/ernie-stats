@@ -7,7 +7,11 @@
     "lib": "lib"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node run-validation-suite.js",
+    "test:core": "node run-validation-suite.js core",
+    "test:integration": "node run-validation-suite.js integration",
+    "test:verbose": "VERBOSE=1 node run-validation-suite.js",
+    "build:archive": "node generate-statistical-database.js"
   },
   "repository": {
     "type": "git",

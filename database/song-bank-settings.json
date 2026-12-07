@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "overall": {
+    "recentExclusion": 5,
+    "rotationWindow": 20,
+    "fallingOutMinimum": 2,
+    "longLostMinimum": 10,
+    "overdueMinimum": 5,
+    "forgottenMinimum": 2
+  },
+  "location": {
+    "recentExclusion": 2,
+    "rotationWindow": 10,
+    "fallingOutMinimum": 2,
+    "neverPlayedMinimum": 10,
+    "overdueMinimum": 3,
+    "freshMinimum": 2,
+    "fallingOutMinimumVisits": 5
+  },
+  "button": {
+    "minimumPlays": 5,
+    "recentExclusion": 2,
+    "minimumPositionAppearances": 3
+  },
+  "onTheTable": {
+    "minimumOccurrences": 2,
+    "recentExclusion": 2,
+    "minimumPositionAppearances": 2
+  },
+  "display": {
+    "initialResultsPerCategory": 5
+  }
+}
