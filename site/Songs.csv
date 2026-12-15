@@ -93,7 +93,7 @@ Song,Type,Cover Artist,Total Plays,First Played,First Venue,First City,Last Play
 "Stay Easy House Remix","Original","",5,"02/27/2026","People's Pub","Bayport","09/05/2026","Camp Pa-Qua-Tuck","Center Moriches",5,7,"Regular",2,4.3,9,4,4
 "The Harder They Come","Cover","Jimmy Cliff",5,"04/12/2023","Blue Point Brewery","Patchogue","09/04/2026","Blue Point Brewery","Patchogue",5,8,"Regular",3,29.8,89,3,3
 "Aisle 8","Original","",4,"12/27/2023","Sayville Theater","Sayville","10/31/2026","People's Pub","Bayport",4,3,"Regular",2,33.3,96,4,4
-"Better Days","Original","",4,"07/15/2018","Shorefront Park","Patchogue","05/17/2024","People's Pub","Bayport",4,93,"Monster Gap",4,31.3,83,4,3
+"Better Days","Original","",4,"07/15/2018","Shorefront Park","Patchogue","05/17/2024","People's Pub","Bayport",4,93,"Monster Gap",4,33.7,90,4,3
 "Blaze On","Cover","Phish",4,"10/09/2022","Beau’s Bar","Greenlawn","10/20/2026","Blue Point Brewery","Patchogue",4,5,"Regular",67,47,73,2,2
 "Carini","Cover","Phish",4,"05/20/2023","Blue Point Brewery","Patchogue","10/22/2024","Blue Point Brewery","Patchogue",4,72,"Monster Gap",21,17.7,21,2,2
 "Colorado Town","Original","",4,"06/27/2026","Arrowhead Ranch","Parksville","11/22/2026","The Warehouse","Amityville",4,1,"Regular",1,4.3,10,4,4
@@ -123,7 +123,7 @@ Song,Type,Cover Artist,Total Plays,First Played,First Venue,First City,Last Play
 "Uncle Rob (Reprise)","Original","",3,"12/01/2023","Blue Point Brewery","Patchogue","01/27/2024","Blue Point Brewery","Patchogue",3,104,"Monster Gap",1,1,1,2,2
 "Voodoo Child","Cover","The Jimi Hendrix Experience",3,"10/28/2023","Beau’s Bar","Greenlawn","08/08/2025","Black Oak Tavern","Oneonta",3,46,"Bust Out",51,32,51,2,2
 "Whipping Post","Cover","The Allman Brothers Band",3,"08/10/2023","Birdies","Patchogue","10/28/2023","Beau’s Bar","Greenlawn",3,112,"Monster Gap",5,3,5,3,2
-"Yesterday","Original","",3,"07/15/2018","Shorefront Park","Patchogue","11/05/2022","Blue Point Brewery","Patchogue",3,145,"Monster Gap",23,21.5,23,3,2
+"Yesterday","Original","",3,"07/15/2018","Shorefront Park","Patchogue","11/05/2022","Blue Point Brewery","Patchogue",3,145,"Monster Gap",30,25,30,3,2
 "You Sexy Thing (Reprise)","Original","",3,"10/09/2022","Beau’s Bar","Greenlawn","02/29/2024","Birdies","Patchogue",3,100,"Monster Gap",39,23.5,39,3,3
 "(A Swingin') Thank You To Brian","Original","",2,"04/05/2023","Blue Point Brewery","Patchogue","04/12/2023","Blue Point Brewery","Patchogue",2,131,"Monster Gap",0,0,0,1,1
 "Drums/Space","Original","",2,"10/31/2024","Sayville Theater","Sayville","08/14/2025","Downtown","Patchogue",2,44,"Bust Out",0,26,26,2,2
@@ -145,7 +145,7 @@ Song,Type,Cover Artist,Total Plays,First Played,First Venue,First City,Last Play
 "The Other One jam","Original","",2,"12/01/2023","Blue Point Brewery","Patchogue","02/29/2024","Birdies","Patchogue",2,100,"Monster Gap",0,7,7,2,1
 "The Wheel","Cover","Jerry Garcia",2,"05/08/2026","Blue Point Brewery","Patchogue","09/21/2026","89 North","Patchogue",2,6,"Regular",0,13,13,2,1
 "Wilson intro","Original","",2,"05/20/2023","Blue Point Brewery","Patchogue","01/27/2024","Blue Point Brewery","Patchogue",2,104,"Monster Gap",0,23,23,1,1
-"Wine Way Out","Original","",2,"07/15/2018","Shorefront Park","Patchogue","02/29/2024","Birdies","Patchogue",2,100,"Monster Gap",0,89,89,2,1
+"Wine Way Out","Original","",2,"07/15/2018","Shorefront Park","Patchogue","02/29/2024","Birdies","Patchogue",2,100,"Monster Gap",0,96,96,2,1
 "Wipe Out","Cover","The Surfaris",2,"10/18/2022","Blue Point Brewery","Patchogue","06/27/2024","Stella Blues","New Haven",2,88,"Monster Gap",0,58,58,2,2
 "Yet Another Jam","Original","",2,"07/26/2022","Jones Beach State Park","Wantagh","09/06/2024","89 North","Patchogue",2,77,"Monster Gap",0,75,75,2,2
 """Heroes""","Cover","David Bowie",1,"11/30/2024","Industry Lounge & Gallery","Huntington","11/30/2024","Industry Lounge & Gallery","Huntington",1,69,"Monster Gap",0,0,0,1,1
@@ -207,7 +207,7 @@ Song,Type,Cover Artist,Total Plays,First Played,First Venue,First City,Last Play
 "Midnight Moonlight","Cover","Old & In the Way",1,"03/29/2023","Blue Point Brewery","Patchogue","03/29/2023","Blue Point Brewery","Patchogue",1,134,"Monster Gap",0,0,0,1,1
 "No One Left To Run With jam","Original","",1,"10/22/2023","Jamesport Farm Brewery","Riverhead","10/22/2023","Jamesport Farm Brewery","Riverhead",1,113,"Monster Gap",0,0,0,1,1
 "Oh! Sweet Nuthin'","Cover","The Velvet Underground",1,"11/25/2023","Industry Lounge & Gallery","Huntington","11/25/2023","Industry Lounge & Gallery","Huntington",1,109,"Monster Gap",0,0,0,1,1
-"Oh! Yeah","Original","",1,"02/24/2019","89 North","Patchogue","02/24/2019","89 North","Patchogue",1,184,"Monster Gap",0,0,0,1,1
+"Oh! Yeah","Original","",1,"02/24/2019","89 North","Patchogue","02/24/2019","89 North","Patchogue",1,186,"Monster Gap",0,0,0,1,1
 "Pac-Man Theme (Remix)","Original","",1,"10/31/2023","Blue Point Brewery","Patchogue","10/31/2023","Blue Point Brewery","Patchogue",1,111,"Monster Gap",0,0,0,1,1
 "Primass (A Brief Reprise)","Original","",1,"10/31/2024","Sayville Theater","Sayville","10/31/2024","Sayville Theater","Sayville",1,71,"Monster Gap",0,0,0,1,1
 "PYITE jam","Original","",1,"12/27/2025","Sayville Theater","Sayville","12/27/2025","Sayville Theater","Sayville",1,34,"Bust Out",0,0,0,1,1

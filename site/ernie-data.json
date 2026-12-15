@@ -10683,9 +10683,9 @@
   },
   {
     "id": "3376d489",
-    "versionId": "gb36195a",
+    "versionId": "g3330a0e1",
     "eventDate": "30-08-2024",
-    "lastUpdated": "2026-10-26T02:57:57.145+0000",
+    "lastUpdated": "2026-12-08T21:58:38.551+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -10827,7 +10827,14 @@
               "info": "incomplete/unfinished [->]"
             },
             {
-              "name": "Blaze On"
+              "name": "Blaze On",
+              "cover": {
+                "mbid": "e01646f2-2a04-450d-8bf2-0d993082e058",
+                "name": "Phish",
+                "sortName": "Phish",
+                "disambiguation": "American rock band formed in Burlington, Vermont, in 1983",
+                "url": "https://www.setlist.fm/setlists/phish-13d6ad51.html"
+              }
             }
           ]
         },
@@ -22476,9 +22483,9 @@
   },
   {
     "id": "4b7ecbf2",
-    "versionId": "g3361953",
+    "versionId": "g2b30a0de",
     "eventDate": "09-10-2022",
-    "lastUpdated": "2026-10-26T02:59:27.334+0000",
+    "lastUpdated": "2026-12-08T21:59:39.304+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -22709,6 +22716,13 @@
             },
             {
               "name": "Blaze On",
+              "cover": {
+                "mbid": "e01646f2-2a04-450d-8bf2-0d993082e058",
+                "name": "Phish",
+                "sortName": "Phish",
+                "disambiguation": "American rock band formed in Burlington, Vermont, in 1983",
+                "url": "https://www.setlist.fm/setlists/phish-13d6ad51.html"
+              },
               "info": "unfinished [->]"
             },
             {
@@ -24154,6 +24168,78 @@
     "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/rj-daniels-rockville-centre-ny-2b7e2cea.html"
   },
   {
+    "id": "537bb309",
+    "versionId": "g4b308796",
+    "eventDate": "28-03-2019",
+    "lastUpdated": "2026-12-09T21:33:36.071+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "33d3b8c1",
+      "name": "RJ Daniels",
+      "city": {
+        "id": "5134203",
+        "name": "Rockville Centre",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.6587138,
+          "long": -73.6412406
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/rj-daniels-rockville-centre-ny-usa-33d3b8c1.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/rj-daniels-rockville-centre-ny-537bb309.html"
+  },
+  {
+    "id": "4b7bb316",
+    "versionId": "g4b30879e",
+    "eventDate": "22-03-2019",
+    "lastUpdated": "2026-12-09T21:32:44.230+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "bd0f1f2",
+      "name": "Beau’s Bar",
+      "city": {
+        "id": "5119377",
+        "name": "Greenlawn",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.86899,
+          "long": -73.36512
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/beaus-bar-greenlawn-ny-usa-bd0f1f2.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/beaus-bar-greenlawn-ny-4b7bb316.html"
+  },
+  {
     "id": "3b7e2ce8",
     "versionId": "g430cd767",
     "eventDate": "20-03-2019",
@@ -24270,6 +24356,150 @@
       ]
     },
     "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/89-north-patchogue-ny-237e2ce3.html"
+  },
+  {
+    "id": "4b7bb312",
+    "versionId": "g533087a5",
+    "eventDate": "09-02-2019",
+    "lastUpdated": "2026-12-09T21:31:11.955+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "43d2f34b",
+      "name": "Velvet Lounge",
+      "city": {
+        "id": "5116060",
+        "name": "East Setauket",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.9414873,
+          "long": -73.1059414
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/velvet-lounge-east-setauket-ny-usa-43d2f34b.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/velvet-lounge-east-setauket-ny-4b7bb312.html"
+  },
+  {
+    "id": "537bb31d",
+    "versionId": "g433087a3",
+    "eventDate": "02-02-2019",
+    "lastUpdated": "2026-12-09T21:29:54.599+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "5bd00fbc",
+      "name": "Halfway Down",
+      "city": {
+        "id": "5117949",
+        "name": "Freeport",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.6576022,
+          "long": -73.5831835
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/halfway-down-freeport-ny-usa-5bd00fbc.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/halfway-down-freeport-ny-537bb31d.html"
+  },
+  {
+    "id": "537bb319",
+    "versionId": "g4b3087aa",
+    "eventDate": "12-01-2019",
+    "lastUpdated": "2026-12-09T21:28:21.650+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "3df050b",
+      "name": "Doc O’Gradys",
+      "city": {
+        "id": "5118226",
+        "name": "Garden City",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.7267682,
+          "long": -73.6342955
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/doc-ogradys-garden-city-ny-usa-3df050b.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/doc-ogradys-garden-city-ny-537bb319.html"
+  },
+  {
+    "id": "437bb327",
+    "versionId": "g533087c1",
+    "eventDate": "06-01-2019",
+    "lastUpdated": "2026-12-09T21:26:17.537+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "43d237af",
+      "name": "BrickHouse Brewery & Restaurant",
+      "city": {
+        "id": "5130672",
+        "name": "Patchogue",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.7656539,
+          "long": -73.0151084
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/brickhouse-brewery-and-restaurant-patchogue-ny-usa-43d237af.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2019/brickhouse-brewery-and-restaurant-patchogue-ny-437bb327.html"
   },
   {
     "id": "3b7e2ce0",
@@ -24454,6 +24684,42 @@
     "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/one-eye-jacks-bethpage-ny-2b7e2cda.html"
   },
   {
+    "id": "437bb32f",
+    "versionId": "g4b3087d6",
+    "eventDate": "11-08-2018",
+    "lastUpdated": "2026-12-09T21:25:01.086+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "43d237af",
+      "name": "BrickHouse Brewery & Restaurant",
+      "city": {
+        "id": "5130672",
+        "name": "Patchogue",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.7656539,
+          "long": -73.0151084
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/brickhouse-brewery-and-restaurant-patchogue-ny-usa-43d237af.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/brickhouse-brewery-and-restaurant-patchogue-ny-437bb32f.html"
+  },
+  {
     "id": "2b7e2cd2",
     "versionId": "g430cd707",
     "eventDate": "15-07-2018",
@@ -24502,6 +24768,78 @@
       ]
     },
     "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/shorefront-park-patchogue-ny-2b7e2cd2.html"
+  },
+  {
+    "id": "4b7bb336",
+    "versionId": "g533087e1",
+    "eventDate": "14-07-2018",
+    "lastUpdated": "2026-12-09T21:23:03.114+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "4bd58b7e",
+      "name": "Riis Park Beach Bazaar",
+      "city": {
+        "id": "5133266",
+        "name": "Queens",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.7498243,
+          "long": -73.7976337
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/riis-park-beach-bazaar-queens-ny-usa-4bd58b7e.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/riis-park-beach-bazaar-queens-ny-4b7bb336.html"
+  },
+  {
+    "id": "437bb333",
+    "versionId": "g433087ef",
+    "eventDate": "22-06-2018",
+    "lastUpdated": "2026-12-09T21:20:37.543+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "7bd3a2fc",
+      "name": "One Eye Jacks",
+      "city": {
+        "id": "5108955",
+        "name": "Bethpage",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.7442664,
+          "long": -73.4820687
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/one-eye-jacks-bethpage-ny-usa-7bd3a2fc.html"
+    },
+    "sets": {
+      "set": []
+    },
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2018/one-eye-jacks-bethpage-ny-437bb333.html"
   },
   {
     "id": "237e2ccb",
