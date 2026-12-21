@@ -1,5 +1,102 @@
 [
   {
+    "id": "537b370d",
+    "versionId": "g331e977",
+    "eventDate": "18-12-2026",
+    "lastUpdated": "2026-12-19T06:01:48.118+0000",
+    "artist": {
+      "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
+      "name": "Ernie & The Band",
+      "sortName": "Ernie & Band, The",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/ernie-and-the-band-43fae74b.html"
+    },
+    "venue": {
+      "id": "13df8995",
+      "name": "Birdies",
+      "city": {
+        "id": "5130672",
+        "name": "Patchogue",
+        "state": "New York",
+        "stateCode": "NY",
+        "coords": {
+          "lat": 40.7656539,
+          "long": -73.0151084
+        },
+        "country": {
+          "code": "US",
+          "name": "United States"
+        }
+      },
+      "url": "https://www.setlist.fm/venue/birdies-patchogue-ny-usa-13df8995.html"
+    },
+    "sets": {
+      "set": [
+        {
+          "song": [
+            {
+              "name": "Crescent Sun",
+              "info": "->"
+            },
+            {
+              "name": "T.N.T.",
+              "cover": {
+                "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1",
+                "name": "AC/DC",
+                "sortName": "AC/DC",
+                "disambiguation": "Australian hard rock band",
+                "url": "https://www.setlist.fm/setlists/acdc-23d6807b.html"
+              },
+              "info": "Debut; unfinished [->]"
+            },
+            {
+              "name": "Crescent Sun"
+            },
+            {
+              "name": "Get Down",
+              "info": "unfinished [->]"
+            },
+            {
+              "name": "Pluto"
+            },
+            {
+              "name": "Money Man",
+              "info": "w/ A Hole of Golf: Many Ernies vs. Rob [->]"
+            },
+            {
+              "name": "Uncle Rob",
+              "info": "[->]"
+            },
+            {
+              "name": "Money Man",
+              "info": "w/ God Rest Ye Merry Gentlemen teases by Ben; no last verse/chorus"
+            },
+            {
+              "name": "Day By Day"
+            }
+          ]
+        },
+        {
+          "encore": 1,
+          "song": [
+            {
+              "name": "Character Zero",
+              "cover": {
+                "mbid": "e01646f2-2a04-450d-8bf2-0d993082e058",
+                "name": "Phish",
+                "sortName": "Phish",
+                "disambiguation": "American rock band formed in Burlington, Vermont, in 1983",
+                "url": "https://www.setlist.fm/setlists/phish-13d6ad51.html"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "info": "The Ernie Invitational #8 w/s/g Leon Trout",
+    "url": "https://www.setlist.fm/setlist/ernie-and-the-band/2026/birdies-patchogue-ny-537b370d.html"
+  },
+  {
     "id": "37ad98b",
     "versionId": "g3322deb",
     "eventDate": "24-11-2026",
@@ -291,9 +388,9 @@
   },
   {
     "id": "2b7d8886",
-    "versionId": "g2b37c0f2",
+    "versionId": "g2b31e81e",
     "eventDate": "31-10-2026",
-    "lastUpdated": "2026-11-02T07:17:34.324+0000",
+    "lastUpdated": "2026-12-19T07:50:26.878+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -340,7 +437,7 @@
                 "disambiguation": "American rock band formed in Burlington, Vermont, in 1983",
                 "url": "https://www.setlist.fm/setlists/phish-13d6ad51.html"
               },
-              "info": "w/ Jump On It teases & Another Brick in the Walk jam; inc./unf. [->]"
+              "info": "w/ Jump On It teases & Another Brick in the Wall Pt. 2 jam; inc./unf. [->]"
             },
             {
               "name": "Get Down"
@@ -1340,9 +1437,9 @@
   },
   {
     "id": "2b71f466",
-    "versionId": "g30e312f",
+    "versionId": "g7b31ee80",
     "eventDate": "15-08-2026",
-    "lastUpdated": "2026-08-27T18:13:32.935+0000",
+    "lastUpdated": "2026-12-19T05:58:26.196+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -1415,7 +1512,7 @@
             },
             {
               "name": "Money Man",
-              "info": "->"
+              "info": "unfinished [->]"
             },
             {
               "name": "Comfortably Numb",
@@ -1592,9 +1689,9 @@
   },
   {
     "id": "137339dd",
-    "versionId": "g7b049aa4",
+    "versionId": "g1331e979",
     "eventDate": "11-07-2026",
-    "lastUpdated": "2026-07-12T22:02:11.930+0000",
+    "lastUpdated": "2026-12-19T06:00:22.104+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -1720,7 +1817,7 @@
             },
             {
               "name": "Money Man",
-              "info": "->"
+              "info": "no WakaWOW jam; unfinished [->]"
             },
             {
               "name": "Crosseyed and Painless",
@@ -1891,9 +1988,9 @@
   },
   {
     "id": "1372592d",
-    "versionId": "g30715ef",
+    "versionId": "g1331e975",
     "eventDate": "27-06-2026",
-    "lastUpdated": "2026-07-09T10:37:05.750+0000",
+    "lastUpdated": "2026-12-19T06:03:46.951+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -1926,7 +2023,7 @@
           "song": [
             {
               "name": "Money Man",
-              "info": "unfinished [->]"
+              "info": "no WakaWOW jam; unfinished [->]"
             },
             {
               "name": "Access Me",
@@ -2454,9 +2551,9 @@
   },
   {
     "id": "63760e0f",
-    "versionId": "g3b10b880",
+    "versionId": "g331e96b",
     "eventDate": "10-04-2026",
-    "lastUpdated": "2026-04-11T21:41:47.528+0000",
+    "lastUpdated": "2026-12-19T06:04:51.874+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -2574,7 +2671,7 @@
             },
             {
               "name": "Money Man",
-              "info": "no WakaWOW jam"
+              "info": "no WakaWOW jam, last verse or chorus"
             },
             {
               "name": "Feel Free",
@@ -11260,9 +11357,9 @@
   },
   {
     "id": "2b76d4ce",
-    "versionId": "g3313e83d",
+    "versionId": "g2331e80b",
     "eventDate": "23-08-2024",
-    "lastUpdated": "2026-04-06T03:39:29.469+0000",
+    "lastUpdated": "2026-12-19T07:52:33.587+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -11407,7 +11504,7 @@
                 "disambiguation": "",
                 "url": "https://www.setlist.fm/setlists/grateful-dead-bd6ad4a.html"
               },
-              "info": "w/ Sugar Magnolia jam ending"
+              "info": "w/ Sugar Magnolia ending"
             },
             {
               "name": "Franklin's Tower",
@@ -15967,9 +16064,9 @@
   },
   {
     "id": "5b76e724",
-    "versionId": "g1b138d04",
+    "versionId": "g331e93b",
     "eventDate": "31-10-2023",
-    "lastUpdated": "2026-04-05T00:57:24.494+0000",
+    "lastUpdated": "2026-12-19T06:11:39.069+0000",
     "artist": {
       "mbid": "9589937a-535c-4dae-b2c4-112d9b4588c8",
       "name": "Ernie & The Band",
@@ -16070,7 +16167,14 @@
             },
             {
               "name": "Viola Lee Blues",
-              "info": "w/ China Cat fakeout intro; incomplete/unfinished [->]"
+              "cover": {
+                "mbid": "a4e14b84-be3f-4cf3-a0d5-54c3c8c4089b",
+                "name": "Cannon’s Jug Stompers",
+                "sortName": "Cannon’s Jug Stompers",
+                "disambiguation": "",
+                "url": "https://www.setlist.fm/setlists/cannons-jug-stompers-53d613ed.html"
+              },
+              "info": "w/ China Cat Sunflower fakeout intro; incomplete/unfinished [->]"
             },
             {
               "name": "China Cat Sunflower",
